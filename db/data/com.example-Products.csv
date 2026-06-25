@@ -1,0 +1,4 @@
+ID,Name,Description,ImageUrl,ReleaseDate,DiscontinuedDate,Price,Height,Width,Depth,Quantity
+6ec0bd7f-11c0-43da-975e-2a8ad9ebae0b,Smartphone Pro,Teléfono inteligente de última generación,https://images.example.com/phone.png,2026-01-10T12:00:00Z,,999.99,14.60,7.00,0.80,120.00
+7a2b5c4d-8e9f-0a1b-2c3d-4e5f6a7b8c9d,Monitor Curvo 27,Monitor para productividad y gaming 4K,https://images.example.com/monitor.png,2026-03-15T09:30:00Z,,349.50,45.20,61.30,18.50,45.00
+a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d,Teclado Mecánico Retro,Teclado con switches mecánicos e iluminación,https://images.example.com/keyboard.png,2025-05-20T08:00:00Z,2026-06-01T23:59:59Z,85.00,3.50,44.00,13.80,0.00
